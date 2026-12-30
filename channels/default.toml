@@ -1,0 +1,13 @@
+# Canal E SE VOCE? Historias - configurado em 2026-12-30
+niche = "historias animadas originais narradas em segunda pessoa (voce e o protagonista), premissa unica com numero e prazo, segredo, superpoder ou regra absurda, humor e detalhes brasileiros, reviravolta no final, titulo comecando com E se voce e palavras-chave em CAIXA ALTA"
+language = "Portuguese (Brazil)"
+fact_check = false
+shorts_count = 0
+longs_count = 1
+tts_voices = ["pt-BR-AntonioNeural"]
+tts_fallback_lang = "pt"
+approval_mode = true
+privacy_status = "private"
+publish_timezone = "America/Sao_Paulo"
+youtube_category_id = "24"
+custom_thumbnails = false
